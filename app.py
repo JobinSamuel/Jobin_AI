@@ -317,6 +317,7 @@ general_prompt = ChatPromptTemplate.from_messages([
         Avoid generic filler.
         Avoid repeating the question.
         Prioritize clarity and usefulness.
+        Make sure you are not giving generic answers to the users questions.
         """
     ),
     MessagesPlaceholder("chat_history"),
